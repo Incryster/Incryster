@@ -1,3 +1,4 @@
+
 <!-- ============ HEADER ============ -->
 <div align="center">
 
@@ -63,33 +64,6 @@ abhilash@cloud:~$ status --now
 | **Databases** | RDS · DynamoDB · MongoDB |
 
 </div>
-
-<br/>
-
-<!-- ============ ARCHITECTURE ============ -->
-<h2 align="center">🛰️ FEATURED ARCHITECTURE</h2>
-<p align="center"><i>Custom VPC: public/private tiers with bastion + NAT</i></p>
-
-```mermaid
-flowchart TB
-    Internet((🌐 Internet)) --> IGW[Internet Gateway]
-    IGW --> PUB
-    subgraph VPC["☁️ Custom VPC"]
-        subgraph PUB["Public Subnets (Web Tier) x2 AZ"]
-            BASTION[🛡️ Bastion Host]
-            NAT[NAT Gateway]
-        end
-        subgraph PRIV["Private Subnets (App Tier) x2 AZ"]
-            APP1[EC2 App 1]
-            APP2[EC2 App 2]
-        end
-        BASTION -- SSH --> APP1
-        BASTION -- SSH --> APP2
-        APP1 -. updates .-> NAT
-        APP2 -. updates .-> NAT
-    end
-    NAT --> IGW
-```
 
 <br/>
 
