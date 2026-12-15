@@ -12,7 +12,7 @@
 <a href="https://www.linkedin.com/in/abhilash-t-anthony-74a529260/"><img src="https://img.shields.io/badge/LINKEDIN-00F5FF?style=for-the-badge&logo=linkedin&logoColor=0d1117&labelColor=0d1117"/></a>
 <a href="mailto:abhilashantony17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7B2FF7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-39FF14?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/LOCATION-BANGALORE_%7C_ANYWHERE_IN_INDIA-FF00E5?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/LOCATION-BANGALORE_%7C_-FF00E5?style=for-the-badge&labelColor=0d1117"/>
 
 </div>
 
